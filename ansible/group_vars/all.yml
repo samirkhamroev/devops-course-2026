@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/samirkhamroev/devops-ci-app"
+app_tag: "fd54d41eea7d80c4db9ef1702cbebd8ecc18033c"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
